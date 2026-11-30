@@ -24,7 +24,7 @@
 # the Postgres major version, and a pgBackRest older than the data directory
 # refuses to restore it. The apt suite is read from the base image, so a
 # bookworm base and a trixie base both work.
-FROM postgres:17
+FROM postgres:19
 
 USER root
 RUN set -eux; \
